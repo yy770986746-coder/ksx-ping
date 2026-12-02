@@ -1,0 +1,10 @@
+name: ping
+on: workflow_dispatch
+jobs:
+  mac:
+    runs-on: macos-13
+    steps:
+      - run: |
+          sw_vers
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-path
